@@ -1,0 +1,5 @@
+{
+  "name": "VKAI",
+  "description": "Um editor de imagens inteligente alimentado pelo Gemini Nano Banana (Flash Image). Adicione imagens, peça edições e veja a mágica acontecer com um fundo relaxante de ondas.",
+  "requestFramePermissions": []
+}
